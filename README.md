@@ -2,6 +2,9 @@
 
 A classic Tic-Tac-Toe desktop game built with Java and JavaFX, featuring a custom chessboard-inspired UI, a rule-based computer opponent, and responsive multithreading.
 
+## video demo
+https://www.youtube.com/watch?v=oifd0a2vvdE
+
 ## ✨ Features
 * **Chessboard-Themed GUI:** Alternating cream (`#f0d9b5`) and walnut (`#b58863`) squares with bold espresso (`#1f1a17`) **X** and crimson (`#8b0000`) **O** marks on a dark wood background (`#2c221e`).
 * **Rule-Based AI Opponent:** The computer checks for winning moves first, blocks your winning moves second, and falls back to the first available square.
